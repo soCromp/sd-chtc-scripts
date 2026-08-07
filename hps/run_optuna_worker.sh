@@ -8,4 +8,4 @@ sleep $((RANDOM % 60)) # random 1-60 seconds
 
 tar -xzvf structureddata.tar.gz
 cd structureddata
-python hps.py $DATASET $MODEL /staging/c/cromp/sd/hps
+python hps.py $DATASET $MODEL /staging/groups/cs_geodes/sd/hps
